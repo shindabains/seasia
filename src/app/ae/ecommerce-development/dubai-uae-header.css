@@ -1,0 +1,55 @@
+.dubai-uae-header {
+  background-color: #0b1c2d;
+ 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+a.dubai-uae-whatsapp-btn,
+.dubai-uae-whatsapp-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  border: 1.5px solid #25d366 !important;
+  background: transparent !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #25d366 !important;
+  text-decoration: none !important;
+}
+
+a.dubai-uae-whatsapp-btn:hover,
+.dubai-uae-whatsapp-btn:hover {
+  background: rgba(37, 211, 102, 0.08) !important;
+}
+
+.dubai-uae-header a.dubai-uae-cta-primary,
+.dubai-uae-header .dubai-uae-cta-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  background: #f0b429 !important;
+  padding: 0.55rem 1.15rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #1a1408 !important;
+  text-decoration: none !important;
+}
+
+.dubai-uae-header a.dubai-uae-cta-primary:hover,
+.dubai-uae-header .dubai-uae-cta-primary:hover {
+  background: #e0a520 !important;
+}
+
+@media (max-width: 639px) {
+  a.dubai-uae-whatsapp-btn,
+  .dubai-uae-whatsapp-btn,
+  .dubai-uae-header a.dubai-uae-cta-primary,
+  .dubai-uae-header .dubai-uae-cta-primary {
+    display: none !important;
+  }
+}

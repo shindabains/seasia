@@ -1,0 +1,340 @@
+.usa-healthcare-hero-overlay {
+  background: rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}
+
+.usa-healthcare-hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+.usa-healthcare-hero-copy {
+  flex: 1 1 0;
+  min-width: 280px;
+  max-width: 720px;
+}
+
+.usa-healthcare-hero-form {
+  flex: 0 0 480px;
+  width: 480px;
+  max-width: 100%;
+  scroll-margin-top: 7rem;
+  border-radius: 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(8, 15, 25, 72);
+  padding: 1.35rem 1.35rem 1.15rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+.usa-healthcare-hero-copy h1 {
+  color: #fff;
+  font-size: clamp(32px, 4.2vw, 52px) !important;
+  line-height: 1.12 !important;
+  font-weight: 700 !important;
+}
+
+.usa-healthcare-accent {
+  color: #0d9488 !important;
+}
+
+.usa-healthcare-form-title {
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+}
+
+.usa-healthcare-form-lead {
+  margin: 0.3rem 0 0 !important;
+  color: rgba(255, 255, 255, 0.55) !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  font-weight: 400 !important;
+}
+
+.usa-healthcare-form-fields {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+}
+
+.usa-healthcare-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+
+.usa-healthcare-field-label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.usa-healthcare-form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.usa-healthcare-form-note {
+  margin: 0.15rem 0 0 !important;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.48) !important;
+  font-size: 11.5px !important;
+  line-height: 1.45 !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+}
+
+@media (max-width: 520px) {
+  .usa-healthcare-form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.usa-healthcare-hero-form p:not(.usa-healthcare-form-lead):not(.usa-healthcare-form-note),
+.usa-healthcare-hero-copy p {
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+}
+
+.usa-healthcare-hero-copy p:first-of-type {
+  font-size: 18px !important;
+}
+
+.usa-healthcare-badge {
+  display: inline-flex !important;
+  border-radius: 9999px !important;
+  border: 1px solid #0d9488 !important;
+  padding: 0.25rem 0.875rem !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  color: #0d9488 !important;
+  text-transform: uppercase !important;
+}
+
+a.usa-healthcare-cta-primary,
+.usa-healthcare-cta-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 9999px !important;
+  background: #0d9488 !important;
+  padding: 0.75rem 1.5rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+a.usa-healthcare-cta-primary:hover,
+.usa-healthcare-cta-primary:hover {
+  background: #0b7d73 !important;
+}
+
+a.usa-healthcare-cta-secondary,
+.usa-healthcare-cta-secondary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 9999px !important;
+  border: 1px solid #0d9488 !important;
+  background: transparent !important;
+  padding: 0.75rem 1.5rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #0d9488 !important;
+  text-decoration: none !important;
+}
+
+a.usa-healthcare-cta-secondary:hover,
+.usa-healthcare-cta-secondary:hover {
+  background: rgba(13, 148, 136, 0.1) !important;
+}
+
+.usa-healthcare-submit {
+  margin-top: 0.25rem;
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+  border-radius: 9999px;
+  background: #0d9488;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.usa-healthcare-submit:hover:not(:disabled) {
+  background: #0b7d73;
+}
+
+.usa-healthcare-submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.usa-healthcare-stats {
+  width: 100%;
+  background: #071412;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.usa-healthcare-stats-inner {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .usa-healthcare-stats-inner {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .usa-healthcare-stats-inner {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+.usa-healthcare-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  text-align: center;
+  padding: 0.35rem 0.25rem;
+}
+
+.usa-healthcare-stat + .usa-healthcare-stat {
+  border-left: 1px solid rgba(13, 148, 136, 0.45);
+}
+
+.usa-healthcare-stat-value {
+  margin: 0 !important;
+  color: #0d9488 !important;
+  font-size: clamp(22px, 2.4vw, 32px) !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+
+.usa-healthcare-stat-num {
+  color: #ffffff !important;
+}
+
+.usa-healthcare-stat-unit {
+  color: #0d9488 !important;
+}
+
+.usa-healthcare-stat-label {
+  margin: 0 !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  font-weight: 400 !important;
+}
+
+@media (max-width: 1023px) {
+  .usa-healthcare-hero-form {
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+
+  .usa-healthcare-stats-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 1rem;
+  }
+
+  .usa-healthcare-stat:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .usa-healthcare-stat:nth-child(even) {
+    border-left: 1px solid rgba(13, 148, 136, 0.45);
+  }
+}
+
+.usa-healthcare-hero-lead-mobile {
+  display: none !important;
+}
+
+@media (max-width: 639px) {
+  .usa-healthcare-hero-overlay {
+    background: rgba(0, 0, 0, 0.62);
+  }
+
+  .usa-healthcare-hero-copy h1,
+  .usa-healthcare-hero-copy .usa-healthcare-hero-lead-mobile {
+    color: #e7e8e9 !important;
+  }
+
+  .usa-healthcare-hero-lead-desktop {
+    display: none !important;
+  }
+
+  .usa-healthcare-hero-lead-mobile {
+    display: block !important;
+  }
+
+  a.usa-healthcare-cta-secondary,
+  .usa-healthcare-cta-secondary {
+    display: none !important;
+  }
+
+  .usa-healthcare-stats-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    padding: 0.85rem 1rem;
+  }
+
+  .usa-healthcare-stat {
+    padding: 0.95rem 0.75rem;
+  }
+
+  .usa-healthcare-stat + .usa-healthcare-stat {
+    border-left: 0;
+    border-top: 0;
+  }
+
+  .usa-healthcare-stat:nth-child(even) {
+    border-left: 1px solid rgba(13, 148, 136, 0.45);
+  }
+
+  .usa-healthcare-stat:nth-child(n + 3) {
+    border-top: 1px solid rgba(13, 148, 136, 0.35);
+  }
+
+  .usa-healthcare-stat-value {
+    font-size: 22px !important;
+  }
+
+  .usa-healthcare-stat-label {
+    font-size: 14px !important;
+    max-width: none;
+  }
+
+  .usa-healthcare-form-check {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,9 @@
+.usa-healthcare-cap-title,
+.usa-healthcare-cap-lead {
+  max-width: none !important;
+}
+
+.usa-healthcare-cap-tab.is-active,
+.usa-healthcare-cap-item.is-open .usa-healthcare-cap-trigger {
+  background: rgba(13, 148, 136, 0.08) !important;
+}

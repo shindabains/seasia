@@ -1,0 +1,55 @@
+/* US healthcare landing — teal theme */
+body:has(.usa-healthcare-page) .global-contact-us,
+body:has(.usa-healthcare-page) a[href="/contact"] {
+  display: none !important;
+}
+.usa-healthcare-page a.usa-healthcare-cta-primary,
+.usa-healthcare-page .usa-healthcare-cta-primary,
+.usa-healthcare-page .usa-healthcare-submit,
+.usa-healthcare-page .usa-healthcare-cta-submit,
+.usa-healthcare-page .usa-healthcare-build-badge {
+  background: #0d9488 !important;
+  color: #ffffff !important;
+  border-color: #0d9488 !important;
+}
+
+.usa-healthcare-page a.usa-healthcare-cta-primary:hover,
+.usa-healthcare-page .usa-healthcare-cta-primary:hover,
+.usa-healthcare-page .usa-healthcare-submit:hover:not(:disabled),
+.usa-healthcare-page .usa-healthcare-cta-submit:hover {
+  background: #0b7d73 !important;
+}
+
+.usa-healthcare-page a.usa-healthcare-cta-secondary,
+.usa-healthcare-page .usa-healthcare-cta-secondary {
+  background: transparent !important;
+  border-color: #0d9488 !important;
+  color: #0d9488 !important;
+}
+
+.usa-healthcare-page .usa-healthcare-accent,
+.usa-healthcare-page .usa-healthcare-badge,
+.usa-healthcare-page .usa-healthcare-stat-value,
+.usa-healthcare-page .usa-healthcare-challenge-badge,
+.usa-healthcare-page .usa-healthcare-ai-badge,
+.usa-healthcare-page .usa-healthcare-cta-badge {
+  color: #0d9488 !important;
+  border-color: #0d9488 !important;
+}
+
+.usa-healthcare-page .usa-healthcare-ai-dot {
+  background: #0d9488 !important;
+}
+
+.usa-healthcare-page .usa-healthcare-cta-checkbox-box {
+  border-color: #0d9488 !important;
+}
+
+.usa-healthcare-page .usa-healthcare-cta-checkbox-box.is-checked {
+  background: #0d9488 !important;
+  border-color: #0d9488 !important;
+}
+
+.usa-healthcare-page .usa-healthcare-footer-link:hover {
+  color: #0d9488 !important;
+}

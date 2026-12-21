@@ -1,0 +1,94 @@
+.usa-healthcare-cta-form {
+  border: 0 !important;
+  background: #fff !important;
+  box-shadow: 0 16px 40px rgba(16, 40, 36, 0.08) !important;
+  padding: 1.55rem 1.45rem 1.35rem !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-form-title {
+  color: #12211f !important;
+  font-size: 22px !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-form-lead {
+  color: #66716f !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-field-label {
+  color: #1a140c !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-cta-input {
+  border: 1px solid #e4e7e6 !important;
+  background: #fff !important;
+  color: #1a140c !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-cta-input::placeholder {
+  color: #9aa8a5 !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-cta-input:focus {
+  box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.35) !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-cta-select-caret {
+  color: #66716f !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-form-check {
+  color: #3d4a47 !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-cta-checkbox-box {
+  border-color: #c5d0cd !important;
+  background: #fff !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-cta-checkbox-box.is-checked {
+  background: #0d9488 !important;
+  border-color: #0d9488 !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-form-note {
+  color: #8a8174 !important;
+}
+
+.usa-healthcare-cta-form .react-international-phone-country-selector-button,
+.usa-healthcare-cta-form .react-international-phone-dial-code-preview,
+.usa-healthcare-cta-form .react-international-phone-input {
+  background: #fff !important;
+  color: #1a140c !important;
+  border: 1px solid #e4e7e6 !important;
+}
+
+.usa-healthcare-cta-form .react-international-phone-country-selector-button {
+  border-right: 0 !important;
+  border-radius: 0.7rem 0 0 0.7rem !important;
+}
+
+.usa-healthcare-cta-form .react-international-phone-dial-code-preview {
+  border-left: 0 !important;
+  border-radius: 0 0.7rem 0.7rem 0 !important;
+  color: #1a140c !important;
+}
+
+.usa-healthcare-cta-form .react-international-phone-dial-code-preview::after {
+  color: #66716f !important;
+}
+
+.usa-healthcare-cta-form .react-international-phone-input {
+  border-radius: 0.7rem !important;
+}
+
+.usa-healthcare-cta-form .react-international-phone-input::placeholder {
+  color: #9aa8a5 !important;
+}
+
+.usa-healthcare-cta-form .usa-healthcare-cta-error {
+  border-color: rgba(185, 28, 28, 0.25);
+  background: #fef2f2;
+  color: #b91c1c;
+}

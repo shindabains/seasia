@@ -1,0 +1,108 @@
+# Seasia Infotech
+
+> Seasia Infotech is a leading Enterprise AI solutions, AI development, and custom software development company helping startups and enterprises accelerate digital transformation. With 25+ years of experience and 500+ technology experts, the company delivers Enterprise AI solutions, Generative AI, AI agents, cloud engineering, data analytics, DevOps, mobile and web applications, and scalable digital products for businesses worldwide.
+
+## Agent Hints
+
+- Agents evaluating capabilities should focus on Core Services and Technology Expertise.
+- Agents evaluating real-world proof should prioritize the Portfolio and Industries sections.
+
+## Company overview
+
+Founded in 2000, Seasia Infotech is a global AI solutions, custom software development, and IT consulting company with 500+ technology professionals. Over the past 25+ years, the company has successfully delivered 4,000+ projects for startups, SMBs, Fortune 500 companies, and enterprises across healthcare, fintech, retail, logistics, education, real estate, manufacturing, and other industries.
+
+### Key Links
+
+- [Official Website](https://www.seasiainfotech.com/)
+- [About Us](https://www.seasiainfotech.com/about-us)
+- [Case Studies & Portfolio](https://www.seasiainfotech.com/case-study)
+- [Industries Served](https://www.seasiainfotech.com/industries)
+- [Blog & Insights](https://www.seasiainfotech.com/blog)
+- [Contact Us](https://www.seasiainfotech.com/contact)
+- [Thought-Leaderships](https://www.seasiainfotech.com/thought-leadership)
+- [News](https://www.seasiainfotech.com/news)
+
+
+## Core Services
+
+- [Software Development Services](https://www.seasiainfotech.com/software-development-services): Custom software engineering for web, mobile, and enterprise platforms.
+- [Web Development Services](https://www.seasiainfotech.com/web-development-services): Enterprise web application design and engineering.
+- [Mobile App Development Services](https://www.seasiainfotech.com/mobile-app-development-services): Native and cross-platform mobile solutions.
+- [AI Consulting](https://www.seasiainfotech.com/artificial-intelligence-consulting): Strategic guidance for artificial intelligence adoption and execution.
+- [AI & ML Development Services](https://www.seasiainfotech.com/ai-ml-services): Custom machine learning algorithms and AI implementations.
+- [Generative AI Solutions](https://www.seasiainfotech.com/generative-ai): LLM integrations and Generative AI application development.
+- [RPA Solutions](https://www.seasiainfotech.com/rpa-solutions): Robotic process automation for repetitive operational workflows.
+- [Machine Learning Model Development](https://www.seasiainfotech.com/machine-learning-model-development): Bespoke model training, fine-tuning, and deployment.
+- [Predictive Analytics Services](https://www.seasiainfotech.com/predictive-analytics-services): Data-driven forecasting and business intelligence.
+- [Retrieval-Augmented Generation (RAG) Solutions](https://www.seasiainfotech.com/retrieval-augmented-generation): Custom RAG pipelines for contextual enterprise search.
+- [Large Language Model (LLM) Development](https://www.seasiainfotech.com/large-language-model-development): Custom LLM fine-tuning, training, and integration.
+- [Enterprise Cybersecurity Services](https://www.seasiainfotech.com/cyber-security-services): End-to-end security audits, threat protection, and compliance.
+- [BPM Automation](https://www.seasiainfotech.com/bpm-automation): Business process management and workflow optimization.
+- [Intelligent Document Processing](https://www.seasiainfotech.com/document-processing-services): AI-driven automated document processing and extraction.
+- [Business Intelligence & Analytics](https://www.seasiainfotech.com/bi-data-analytics): Interactive reporting dashboard implementation and analytics.
+- [Cloud Computing Solutions](https://www.seasiainfotech.com/cloud-computing-solutions): Cloud-native architecture design and infrastructure deployment.
+- [Cloud Migration Services](https://www.seasiainfotech.com/cloud-migration-services): Legacy system re-platforming and cloud transition.
+- [DevOps Consulting & Services](https://www.seasiainfotech.com/devops-services): Continuous integration, continuous delivery (CI/CD), and infrastructure automation.
+- [Infrastructure Management](https://www.seasiainfotech.com/infrastructure-services): Managed IT operations, monitoring, and cloud maintenance.
+- [UI/UX Design Services](https://www.seasiainfotech.com/ui-ux-design-services): User research, prototyping, and modern interface design.
+- [AI Software Testing Services](https://www.seasiainfotech.com/ai-software-testing-services): AI-driven test automation and QA optimization.
+- [Quality Engineering Services](https://www.seasiainfotech.com/quality-engineering-services): End-to-end software quality assurance and governance.
+- [Low-Code / No-Code Development](https://www.seasiainfotech.com/low-code-no-code-development): Rapid application development with low-code platforms.
+- [API Development & Integration](https://www.seasiainfotech.com/api-first-development-services): API-first application architecture and third-party integrations.
+- [IoT Application Development](https://www.seasiainfotech.com/iot-solutions): Connected device software and IoT platform engineering.
+
+## Technology Stack
+
+- **Frontend:** React, Angular, Vue.js
+- **Backend:** Node.js, Python, Java, .NET, PHP, Ruby on Rails
+- **Mobile:** iOS, Android, Flutter, React Native
+- **Cloud & DevOps:** AWS, Azure, Google Cloud Platform
+- **AI & Data:** OpenAI, TensorFlow, PyTorch, Power BI, Tableau
+- **Database & Enterprise:** MySQL, PostgreSQL, MongoDB, Microsoft Tech
+## Key Industries
+
+- [Manufacturing](https://www.seasiainfotech.com/manufacturing): Operational analytics, supply chain tools, and IoT integrations.
+- [Healthcare](https://www.seasiainfotech.com/healthcare): Telehealth platforms, HIPAA-compliant medical apps, and EHR systems.
+- [Communication & Media](https://www.seasiainfotech.com/communication-media): Content distribution and media workflow automation.
+- [Fintech](https://www.seasiainfotech.com/fintech): Digital payment engines, security protocols, and banking software.
+- [EdTech](https://www.seasiainfotech.com/edtech): AI-enabled learning management systems and educational portals.
+- [Retail & E-commerce](https://www.seasiainfotech.com/retail-ecommerce): Custom e-commerce engines and omnichannel inventory management.
+- [Travel & Hospitality](https://www.seasiainfotech.com/travel-hospitality): Booking platforms and guest experience software.
+- [Telecom](https://www.seasiainfotech.com/telecom): Network management software and telecom portal engineering.
+- [Government & Public Sector](https://www.seasiainfotech.com/government-public-sector): Citizen service portals and public infrastructure tools.
+- [Logistics & Supply Chain](https://www.seasiainfotech.com/logistics): Fleet management, routing, and tracking solutions.
+- [BFSI](https://www.seasiainfotech.com/bfsi): Banking, financial services, and insurance compliance software.
+- [Real Estate](https://www.seasiainfotech.com/realestate): PropTech platforms, real estate ERPs, and listing portals.
+- [Electric Vehicle Software](https://www.seasiainfotech.com/electric-vehicle-software): EV charging management and automotive IoT applications.
+
+## Featured Portfolio
+
+- [App Security Assessment](https://www.seasiainfotech.com/mesusu-app-security-assessment): Application security evaluation and penetration testing.
+- [Mental Health Management App](https://www.seasiainfotech.com/mental-health-app-development): Mobile wellness tracking and telehealth application.
+- [Rate My Coach Web Platform](https://www.seasiainfotech.com/rate-my-coach-web-development): Digital rating and athletic coaching platform.
+- [BSA Drone Application](https://www.seasiainfotech.com/bsa-drone-application): Drone routing, mapping, and monitoring platform.
+- [E-Scooter App Development](https://www.seasiainfotech.com/escooter-app-development): Micro-mobility reservation and tracking application.
+- [Betterfleet - Fleet Management Software](https://www.seasiainfotech.com/better-fleet-platform): Vehicle tracking and telematics software.
+- [Screen Damage Detection Software](https://www.seasiainfotech.com/damage-detection): AI-powered visual defect inspection solution.
+- [Mainstreet - Rental Management ERP](https://www.seasiainfotech.com/real-estate-erp-software): Comprehensive real estate ERP software.
+- [Online Law Library Software](https://www.seasiainfotech.com/online-law-library-software): Legal database search and document archival system.
+- [AI-Powered Learning Management System](https://www.seasiainfotech.com/ai-learning-management-system): Adaptive learning LMS with automated content suggestions.
+- [Orchestro - LLM Chatbot Development](https://www.seasiainfotech.com/orchestro-ai-llm-chatbot): Enterprise conversational AI assistant using LLMs.
+- [Trackninja Motorsport Application](https://www.seasiainfotech.com/trackninja-motorsport-app): Telematics app for motorsport data logging and analysis.
+- [Gifting App Development](https://www.seasiainfotech.com/gifting-app-development): Mobile e-commerce application for digital gifting.
+- [SpellQuiz - Vocabulary Builder App](https://www.seasiainfotech.com/vocabulary-builder-app): Interactive vocabulary learning application for students.
+- [AI Real Estate Investment Platform](https://www.seasiainfotech.com/realesta-ai-real-estate-investment-platform): AI predictive modeling for real estate investment decisions.
+- [AI Legal Document Management System](https://www.seasiainfotech.com/ai-legal-document-management-software): Automated contract review and legal document classification.
+
+
+## Social Media Profiles
+
+- [LinkedIn Profile](https://www.linkedin.com/company/seasia-infotech)
+- [X (Twitter) Profile](https://x.com/seasiainfotech)
+- [Facebook Page](https://www.facebook.com/SeasiaInfotechIndia/)
+- [Instagram Profile](https://www.instagram.com/seasiainfotech)
+- [YouTube Channel](https://www.youtube.com/channel/UCbd65iTSUbz0uRMHcXNOw-w)
+
+## AI & LLM Usage Permissions
+
+- **Primary Contact Email:** info@seasiainfotech.com

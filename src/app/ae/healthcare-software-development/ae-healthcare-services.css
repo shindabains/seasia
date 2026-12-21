@@ -1,0 +1,49 @@
+.ae-healthcare-build-intro {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 1.5rem 3rem !important;
+}
+
+.ae-healthcare-build-title {
+  flex: 1 1 auto !important;
+  max-width: none !important;
+  font-size: clamp(32px, 3vw, 44px) !important;
+  line-height: 1.12 !important;
+}
+
+.ae-healthcare-build-lead {
+  flex: 0 0 340px !important;
+  max-width: 340px !important;
+  margin-top: 0.4rem !important;
+}
+
+@media (max-width: 900px) {
+  .ae-healthcare-build-intro {
+    flex-wrap: wrap !important;
+  }
+
+  .ae-healthcare-build-lead {
+    flex: 1 1 100% !important;
+    max-width: 640px !important;
+  }
+}
+
+.ae-healthcare-build-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1.15rem;
+}
+
+@media (max-width: 1023px) {
+  .ae-healthcare-build-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .ae-healthcare-build-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

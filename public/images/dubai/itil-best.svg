@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="56" viewBox="0 0 140 56" fill="none">
+  <rect x="2" y="8" width="40" height="40" rx="6" fill="#5B2C6F"/>
+  <path d="M22 16c-6.6 0-10 4.4-10 10.2 0 4.4 2.4 7.4 6.6 8.8L16 40h6.2l2.2-4.6c.4 0 .8.1 1.2.1 7.2 0 10.4-4.6 10.4-10.3C36 20.4 31.4 16 22 16zm0 14.6c-2.8 0-4.6-1.8-4.6-4.4S19.2 21.8 22 21.8s4.6 1.8 4.6 4.4-1.8 4.4-4.6 4.4z" fill="#fff"/>
+  <text x="50" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#4A235A">ITIL</text>
+  <rect x="50" y="34" width="52" height="14" rx="2" fill="#4A235A"/>
+  <text x="76" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#fff">Best</text>
+</svg>

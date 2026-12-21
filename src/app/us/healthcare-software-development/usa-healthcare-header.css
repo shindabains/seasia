@@ -1,0 +1,95 @@
+.usa-healthcare-header {
+  background-color: #031e1b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+a.usa-healthcare-header-phone,
+.usa-healthcare-header-phone {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.45rem !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  border: 1.5px solid #2dd4bf !important;
+  background: transparent !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  color: #2dd4bf !important;
+  text-decoration: none !important;
+}
+
+a.usa-healthcare-header-phone:hover,
+.usa-healthcare-header-phone:hover {
+  background: rgba(45, 212, 191, 0.1) !important;
+}
+
+a.usa-healthcare-whatsapp-btn,
+.usa-healthcare-whatsapp-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  border: 1.5px solid #25d366 !important;
+  background: transparent !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #25d366 !important;
+  text-decoration: none !important;
+}
+
+a.usa-healthcare-whatsapp-btn:hover,
+.usa-healthcare-whatsapp-btn:hover {
+  background: rgba(37, 211, 102, 0.08) !important;
+}
+
+.usa-healthcare-header a.usa-healthcare-cta-primary,
+.usa-healthcare-header .usa-healthcare-cta-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  background: #0d9488 !important;
+  padding: 0.55rem 1.15rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+.usa-healthcare-header a.usa-healthcare-cta-primary:hover,
+.usa-healthcare-header .usa-healthcare-cta-primary:hover {
+  background: #0b7d73 !important;
+}
+
+@media (max-width: 639px) {
+  .usa-healthcare-logo {
+    width: 28px;
+    height: 36px;
+    overflow: hidden;
+  }
+
+  .usa-healthcare-logo-image {
+    height: 36px !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  a.usa-healthcare-header-phone,
+  .usa-healthcare-header-phone {
+    display: inline-flex !important;
+    padding: 0.45rem 0.7rem !important;
+    font-size: 0.8125rem !important;
+  }
+
+  a.usa-healthcare-whatsapp-btn,
+  .usa-healthcare-whatsapp-btn,
+  .usa-healthcare-header a.usa-healthcare-cta-primary,
+  .usa-healthcare-header .usa-healthcare-cta-primary {
+    display: none !important;
+  }
+}

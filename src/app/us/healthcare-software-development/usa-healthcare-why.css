@@ -1,0 +1,100 @@
+.usa-healthcare-why {
+  background:
+    radial-gradient(ellipse 80% 55% at 50% 0%, #0c4a42 0%, rgba(12, 74, 66, 0) 70%),
+    #031e1b;
+  padding: 4.75rem 1.25rem 5rem;
+}
+
+.usa-healthcare-why-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.usa-healthcare-why-intro {
+  margin: 0 auto 2.4rem;
+  text-align: center;
+}
+
+.usa-healthcare-why-title {
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: clamp(32px, 3.4vw, 48px) !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+
+.usa-healthcare-why-lead {
+  margin: 0.9rem auto 0 !important;
+  color: rgba(255, 255, 255, 0.62) !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+}
+
+.usa-healthcare-why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.usa-healthcare-why-card {
+  border-radius: 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #052c27;
+  padding: 1.45rem 1.2rem 1.55rem;
+}
+
+.usa-healthcare-why-card-title {
+  margin: 0 0 0.85rem !important;
+  color: #fff !important;
+  font-size: 26px !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  white-space: pre-line;
+}
+
+.usa-healthcare-why-highlight {
+  margin: 0 0 0.75rem !important;
+  color: #fff !important;
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+  font-weight: 700 !important;
+}
+
+.usa-healthcare-why-body {
+  margin: 0 !important;
+  color: rgba(255, 255, 255, 0.62) !important;
+  font-size: 14px !important;
+  line-height: 1.55 !important;
+}
+
+@media (max-width: 1023px) {
+  .usa-healthcare-why-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .usa-healthcare-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .usa-healthcare-why-lead,
+  .usa-healthcare-why-highlight,
+  .usa-healthcare-why-body {
+    font-size: 16px !important;
+  }
+}
+
+@media (min-width: 640px) {
+  .usa-healthcare-why {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .usa-healthcare-why {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}

@@ -1,0 +1,55 @@
+/* US healthcare landing — teal theme */
+body:has(.ae-healthcare-page) .global-contact-us,
+body:has(.ae-healthcare-page) a[href="/contact"] {
+  display: none !important;
+}
+.ae-healthcare-page a.ae-healthcare-cta-primary,
+.ae-healthcare-page .ae-healthcare-cta-primary,
+.ae-healthcare-page .ae-healthcare-submit,
+.ae-healthcare-page .ae-healthcare-cta-submit,
+.ae-healthcare-page .ae-healthcare-build-badge {
+  background: #1769D2 !important;
+  color: #ffffff !important;
+  border-color: #2F6BFF !important;
+}
+
+.ae-healthcare-page a.ae-healthcare-cta-primary:hover,
+.ae-healthcare-page .ae-healthcare-cta-primary:hover,
+.ae-healthcare-page .ae-healthcare-submit:hover:not(:disabled),
+.ae-healthcare-page .ae-healthcare-cta-submit:hover {
+  background: #1D4ED8 !important;
+}
+
+.ae-healthcare-page a.ae-healthcare-cta-secondary,
+.ae-healthcare-page .ae-healthcare-cta-secondary {
+  background: transparent !important;
+  border-color: #2F6BFF !important;
+  color: #2F6BFF !important;
+}
+
+.ae-healthcare-page .ae-healthcare-accent,
+.ae-healthcare-page .ae-healthcare-badge,
+.ae-healthcare-page .ae-healthcare-stat-value,
+.ae-healthcare-page .ae-healthcare-challenge-badge,
+.ae-healthcare-page .ae-healthcare-ai-badge,
+.ae-healthcare-page .ae-healthcare-cta-badge {
+  color: #649BE1 !important;
+  border-color: #2F6BFF !important;
+}
+
+.ae-healthcare-page .ae-healthcare-ai-dot {
+  background: #2F6BFF !important;
+}
+
+.ae-healthcare-page .ae-healthcare-cta-checkbox-box {
+  border-color: #2F6BFF !important;
+}
+
+.ae-healthcare-page .ae-healthcare-cta-checkbox-box.is-checked {
+  background: #2F6BFF !important;
+  border-color: #2F6BFF !important;
+}
+
+.ae-healthcare-page .ae-healthcare-footer-link:hover {
+  color: #2F6BFF !important;
+}

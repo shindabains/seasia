@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" fill="none">
+  <ellipse cx="22" cy="26" rx="12" ry="10" fill="#00A1E0"/>
+  <ellipse cx="36" cy="22" rx="14" ry="12" fill="#00A1E0"/>
+  <ellipse cx="50" cy="27" rx="11" ry="9" fill="#00A1E0"/>
+  <text x="68" y="22" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#032D60">salesforce</text>
+  <text x="68" y="38" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#5C5C5C">partner</text>
+</svg>

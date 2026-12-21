@@ -1,0 +1,498 @@
+.ae-healthcare-cap {
+  background: #E3EDF8;
+  padding: 4.25rem 1.25rem 4.75rem;
+  container: capabilities / inline-size;
+}
+
+.ae-healthcare-cap-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.ae-healthcare-cap-title {
+  margin: 0 !important;
+  max-width: none;
+  color: #0B1224 !important;
+  font-size: clamp(32px, 4vw, 48px) !important;
+  line-height: 1.12 !important;
+  font-weight: 700 !important;
+}
+
+.ae-healthcare-cap-bullets {
+  list-style: none;
+  margin: 1.35rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.ae-healthcare-cap-bullets li {
+  position: relative;
+  padding-left: 1.45rem;
+  color: #243044;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.ae-healthcare-cap-bullets li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #2F6BFF;
+  font-weight: 700;
+}
+
+.ae-healthcare-cap-lead {
+  margin: 0.9rem 0 0 !important;
+  max-width: none;
+  color: #5B6573 !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+}
+
+.ae-healthcare-cap-desktop {
+  margin-top: 1.75rem;
+  background: #fff;
+  border-radius: 1.15rem;
+  box-shadow: 0 10px 30px rgba(16, 40, 36, 0.06);
+  overflow: hidden;
+}
+
+.ae-healthcare-cap-accordion {
+  display: none;
+}
+
+.ae-healthcare-cap-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid #e4eeec;
+}
+
+.ae-healthcare-cap-tab {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1.05rem 1.15rem 1rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-right: 1px solid #e4eeec;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ae-healthcare-cap-tab:last-child {
+  border-right: 0;
+}
+
+.ae-healthcare-cap-tab.is-active {
+  border-bottom-color: rgba(23, 105, 210, 1);
+  background: rgba(47, 107, 255, 0.08);
+}
+
+.ae-healthcare-cap-tab-num {
+  flex-shrink: 0;
+  color: #9aa8a5;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.ae-healthcare-cap-tab.is-active .ae-healthcare-cap-tab-num,
+.ae-healthcare-cap-item.is-open .ae-healthcare-cap-tab-num {
+  color: #1769D2;
+}
+
+.ae-healthcare-cap-tab-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.ae-healthcare-cap-tab-label {
+  color: #0B1224;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.ae-healthcare-cap-tab.is-active .ae-healthcare-cap-tab-label,
+.ae-healthcare-cap-item.is-open .ae-healthcare-cap-tab-label {
+  color: #1769D2;
+}
+
+.ae-healthcare-cap-tab-summary {
+  color: #7b8784;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.ae-healthcare-cap-tab.is-active .ae-healthcare-cap-tab-summary,
+.ae-healthcare-cap-item.is-open .ae-healthcare-cap-tab-summary {
+  color: #1769D2;
+}
+
+.ae-healthcare-cap-panel {
+  padding: 1.45rem 1.35rem 1.35rem;
+}
+
+.ae-healthcare-cap-eyebrow {
+  margin: 0 0 0.45rem !important;
+  color: rgba(23, 105, 210, 1) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+}
+
+.ae-healthcare-cap-heading {
+  margin: 0 !important;
+  max-width: 760px;
+  color: #0B1224 !important;
+  font-size: clamp(22px, 2.4vw, 30px) !important;
+  line-height: 1.25 !important;
+  font-weight: 700 !important;
+}
+
+.ae-healthcare-cap-body {
+  margin: 0.55rem 0 0 !important;
+  max-width: 820px;
+  color: #5B6573 !important;
+  font-size: 14.5px !important;
+  line-height: 1.6 !important;
+}
+
+.ae-healthcare-cap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.25rem;
+}
+
+.ae-healthcare-cap-card {
+  border: 1px solid #d7ebe7;
+  border-radius: 0.9rem;
+  padding: 1.05rem 1rem 1.1rem;
+  background: #fff;
+}
+
+.ae-healthcare-cap-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0.75rem;
+}
+
+.ae-healthcare-cap-card-title {
+  margin: 0 0 0.4rem !important;
+  color: #0B1224 !important;
+  font-size: 18px !important;
+  line-height: 1.35 !important;
+  font-weight: 700 !important;
+}
+
+.ae-healthcare-cap-card-body {
+  margin: 0 !important;
+  color: #5f6b68 !important;
+  font-size: 13.5px !important;
+  line-height: 1.55 !important;
+}
+
+.ae-healthcare-cap-points {
+  margin: 0.15rem 0 0 !important;
+  padding: 0;
+  list-style: none;
+}
+
+.ae-healthcare-cap-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  color: #3d4a47;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.ae-healthcare-cap-points li + li {
+  margin-top: 0.28rem;
+}
+
+.ae-healthcare-cap-points li::before {
+  content: "›";
+  flex-shrink: 0;
+  color: #2F6BFF;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.ae-healthcare-cap-check {
+  margin: 0.7rem 0 0 !important;
+  color: #2F6BFF !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  font-weight: 600 !important;
+}
+
+.ae-healthcare-cap-check span {
+  font-weight: 700;
+}
+
+.ae-healthcare-cap-rows {
+  margin-top: 1.25rem;
+  overflow: hidden;
+  border: 1px solid #d7ebe7;
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+.ae-healthcare-cap-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+  padding: 0.95rem 1.2rem;
+}
+
+.ae-healthcare-cap-row + .ae-healthcare-cap-row {
+  border-top: 1px solid #e4eeec;
+}
+
+.ae-healthcare-cap-row-title {
+  margin: 0 !important;
+  color: #0B1224 !important;
+  font-size: 15px !important;
+  line-height: 1.35 !important;
+  font-weight: 700 !important;
+}
+
+.ae-healthcare-cap-row-body {
+  margin: 0 !important;
+  color: #5f6b68 !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+.ae-healthcare-cap-delivered {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 1.5rem 0 0 !important;
+  border: 1px solid #d5e1f2 !important;
+  border-radius: 0.8rem !important;
+  background: #e8f0fa !important;
+  padding: 1.05rem 1.5rem !important;
+  color: #2a3544 !important;
+  font-size: 14.5px !important;
+  line-height: 1.5 !important;
+  text-align: center !important;
+}
+
+.ae-healthcare-cap-delivered strong {
+  font-weight: 700;
+}
+
+.ae-healthcare-cap-link {
+  display: inline-flex;
+  margin-top: 1.05rem;
+  color: rgba(23, 105, 210, 1) !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none !important;
+}
+
+.ae-healthcare-cap-link:hover {
+  color: #1D4ED8;
+}
+
+.ae-healthcare-cap-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1rem 0 0 !important;
+  padding: 0;
+  list-style: none;
+}
+
+.ae-healthcare-cap-chips li {
+  border: 1px solid #97BCEB;
+  border-radius: 999px;
+  background: #fff;
+  padding: 0.42rem 0.85rem;
+  color: #1769D2;
+  background-color: #EDF3FC;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.045em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.ae-healthcare-cap-stat {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-top: 0.95rem;
+  border: 1px solid #d7ebe7;
+  border-radius: 0.85rem;
+  padding: 0.85rem 1.1rem;
+}
+
+.ae-healthcare-cap-stat-value {
+  flex-shrink: 0;
+  margin: 0 !important;
+  padding-right: 1.1rem;
+  border-right: 1px solid #d7ebe7;
+  color: #2F6BFF !important;
+  font-size: 28px !important;
+  line-height: 1 !important;
+  font-weight: 700 !important;
+}
+
+.ae-healthcare-cap-stat-text {
+  margin: 0 !important;
+  color: #3d4a47 !important;
+  font-size: 14px !important;
+  line-height: 1.45 !important;
+}
+
+.ae-healthcare-cap-item {
+  background: #fff;
+  border-radius: 0.9rem;
+  box-shadow: 0 8px 22px rgba(16, 40, 36, 0.05);
+  overflow: hidden;
+}
+
+.ae-healthcare-cap-item + .ae-healthcare-cap-item {
+  margin-top: 0.75rem;
+}
+
+.ae-healthcare-cap-trigger {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 1rem 1rem 0.95rem;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ae-healthcare-cap-item.is-open .ae-healthcare-cap-trigger {
+  border-left-color: #2F6BFF;
+  background: rgba(47, 107, 255, 0.08);
+}
+
+.ae-healthcare-cap-chevron {
+  width: 18px;
+  height: 18px;
+  margin-left: auto;
+  flex-shrink: 0;
+  color: #2F6BFF;
+  transition: transform 0.2s ease;
+}
+
+.ae-healthcare-cap-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.ae-healthcare-cap-item .ae-healthcare-cap-panel {
+  padding-top: 0.2rem;
+}
+
+@media (min-width: 640px) {
+  .ae-healthcare-cap {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ae-healthcare-cap {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .ae-healthcare-cap-row {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-tab-label {
+    font-size: 16px;
+  }
+
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-tab-summary {
+    font-size: 15px;
+  }
+
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-panel {
+    padding-top: 20px;
+  }
+
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-body,
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-card-body,
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-row-body,
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-stat-text,
+  .ae-healthcare-cap-accordion .ae-healthcare-cap-check {
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .ae-healthcare-cap,
+  .ae-healthcare-cap-accordion,
+  .ae-healthcare-cap-item {
+    overflow-anchor: none;
+  }
+
+  .ae-healthcare-cap-desktop {
+    display: none;
+  }
+
+  .ae-healthcare-cap-accordion {
+    display: block;
+    margin-top: 1.5rem;
+  }
+
+  .ae-healthcare-cap-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 1023px) {
+  .ae-healthcare-cap-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@container capabilities (max-width: 1023px) {
+  .ae-healthcare-cap-desktop {
+    display: none;
+  }
+
+  .ae-healthcare-cap-accordion {
+    display: block;
+    margin-top: 1.5rem;
+  }
+
+  .ae-healthcare-cap-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container capabilities (min-width: 700px) and (max-width: 1023px) {
+  .ae-healthcare-cap-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

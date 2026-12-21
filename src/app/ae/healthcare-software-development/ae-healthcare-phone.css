@@ -1,0 +1,142 @@
+.ae-healthcare-phone .react-international-phone-input-container {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  gap: 0.5rem;
+  background: transparent;
+  border-radius: 0;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-country-selector-button,
+.ae-healthcare-phone--dark .react-international-phone-dial-code-preview {
+  background: #1B2740 !important;
+  color: #fff !important;
+  height: 44px;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  appearance: none !important;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-country-selector-button {
+  border-radius: 0.7rem 0 0 0.7rem !important;
+  padding: 0 0.15rem 0 0.7rem !important;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-dial-code-preview {
+  display: flex;
+  align-items: center;
+  margin-left: -0.5rem;
+  border: none !important;
+  border-radius: 0 0.7rem 0.7rem 0;
+  padding: 0 0.75rem 0 0.15rem;
+  font-size: 14px;
+  gap: 0.35rem;
+  --react-international-phone-dial-code-preview-border-color: transparent;
+  --react-international-phone-border-color: transparent;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-dial-code-preview::after {
+  content: "▾";
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-country-selector-button__dropdown-arrow {
+  display: none;
+}
+
+.ae-healthcare-phone--light .react-international-phone-input-container {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  gap: 0.5rem;
+}
+
+.ae-healthcare-phone .react-international-phone-input,
+.ae-healthcare-phone .react-international-phone-country-selector-button {
+  height: 44px;
+  background: transparent !important;
+  border: none !important;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-country-selector-button {
+  background: #1B2740 !important;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-input {
+  color: #fff !important;
+  background: #1B2740 !important;
+  border-radius: 0.7rem !important;
+  padding-left: 0.9rem !important;
+}
+
+.ae-healthcare-phone--dark .react-international-phone-input::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.ae-healthcare-phone--light .react-international-phone-country-selector-button,
+.ae-healthcare-phone--light .react-international-phone-dial-code-preview {
+  background: #fff !important;
+  color: #1a140c !important;
+  height: 44px;
+  border: 1px solid #e4e7e6 !important;
+}
+
+.ae-healthcare-phone--light .react-international-phone-country-selector-button {
+  border-radius: 0.7rem 0 0 0.7rem !important;
+  border-right: 0 !important;
+  padding: 0 0.15rem 0 0.7rem !important;
+}
+
+.ae-healthcare-phone--light .react-international-phone-dial-code-preview {
+  display: flex;
+  align-items: center;
+  margin-left: -0.5rem;
+  border-radius: 0 0.7rem 0.7rem 0;
+  border-left: 0 !important;
+  padding: 0 0.75rem 0 0.15rem;
+  font-size: 14px;
+  gap: 0.35rem;
+}
+
+.ae-healthcare-phone--light .react-international-phone-dial-code-preview::after {
+  content: "▾";
+  color: #5B6573;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.ae-healthcare-phone--light .react-international-phone-country-selector-button__dropdown-arrow {
+  display: none;
+}
+
+.ae-healthcare-phone--light .react-international-phone-input {
+  color: #1a140c !important;
+  background: #fff !important;
+  border: 1px solid #e4e7e6 !important;
+  border-radius: 0.7rem !important;
+  padding-left: 0.9rem !important;
+}
+
+.ae-healthcare-phone--light .react-international-phone-input::placeholder {
+  color: #9aa8a5;
+}
+
+.ae-healthcare-phone--dark:focus-within .react-international-phone-input {
+  box-shadow: 0 0 0 2px rgba(47, 107, 255, 0.7);
+}
+
+.ae-healthcare-phone--light:focus-within .react-international-phone-input-container {
+  border-color: #2F6BFF;
+  box-shadow: 0 0 0 3px rgba(47, 107, 255, 0.18);
+}
+
+.ae-healthcare-phone .react-international-phone-dial-code-preview {
+  cursor: pointer;
+}
+
+.ae-healthcare-phone .react-international-phone-country-selector-dropdown {
+  z-index: 40;
+}

@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "noEmit": true,
+    "incremental": true,
+    "module": "esnext",
+    "esModuleInterop": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "src/app/components/AOSWrapper.jsx",
+    "src/app/data/cloud-security-compliance.ts",
+    "src/app/data/cloud-infrastructure.ts",
+    "src/app/data/cicd-devops.ts",
+    "src/app/data/cloud-migration.ts",
+    "src/app/data/web3development.js",
+    "src/app/dashboard-view/page.jsx",
+    "src/app/dmv-software/dmvIcons.jsx",
+    "src/app/components/revampcomp/index/LogoLoop.jsx",
+    ".next/dev/types/**/*.ts"
+, "src/app/database-development-services/database-icons.jsx"  ],
+  "exclude": ["node_modules"]
+}

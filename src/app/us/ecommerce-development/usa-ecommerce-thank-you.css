@@ -1,0 +1,107 @@
+.usa-ecommerce-thankyou-header {
+  background: #404a58;
+}
+
+.usa-ecommerce-thankyou-header-inner {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+}
+
+.usa-ecommerce-thankyou-logo {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+body:has(.usa-ecommerce-thankyou) #site-content {
+  min-height: 0;
+}
+
+body:has(.usa-ecommerce-thankyou) a[aria-label="Chat with Seasia Infotech on WhatsApp"] {
+  display: none !important;
+}
+
+.usa-ecommerce-thankyou {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 64px);
+  padding: 3rem 1.25rem 4rem;
+  background:
+    radial-gradient(520px 420px at 8% 96%, rgba(186, 214, 255, 0.72), transparent 68%),
+    radial-gradient(560px 420px at 98% 4%, rgba(196, 220, 255, 0.7), transparent 66%),
+    #ffffff;
+}
+
+.usa-ecommerce-thankyou-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(720px, 100%);
+  text-align: center;
+}
+
+.usa-ecommerce-thankyou-mark {
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  margin-bottom: 1.6rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 5px solid #3b6fe8;
+  box-shadow: 0 14px 28px rgba(59, 111, 232, 0.18);
+}
+
+.usa-ecommerce-thankyou h1 {
+  margin: 0 0 0.9rem !important;
+  max-width: 560px;
+  color: #111827 !important;
+  font-size: 40px !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.02em;
+}
+
+.usa-ecommerce-thankyou h1 span {
+  color: #3b6fe8;
+}
+
+.usa-ecommerce-thankyou p {
+  margin: 0 !important;
+  max-width: 560px;
+  color: #6b7280 !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+}
+
+a.usa-ecommerce-thankyou-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.35rem;
+  border-radius: 999px;
+  background: #3b6fe8;
+  padding: 0.72rem 1.35rem;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none !important;
+  box-shadow: 0 10px 22px rgba(59, 111, 232, 0.28);
+}
+
+a.usa-ecommerce-thankyou-home:hover {
+  background: #2f5ed0;
+}
+
+@media (max-width: 639px) {
+  .usa-ecommerce-thankyou h1 {
+    font-size: 30px !important;
+  }
+}

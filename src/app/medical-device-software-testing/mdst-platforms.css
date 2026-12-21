@@ -1,0 +1,93 @@
+.mdst-platforms {
+  background: #fff;
+  padding: 4.5rem 1.25rem 3.5rem;
+}
+
+.mdst-platforms-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.mdst-platforms-title {
+  margin: 0 0 0.75rem !important;
+  color: #111 !important;
+  font-size: 40px !important;
+  line-height: 1.15 !important;
+  font-weight: 800 !important;
+  text-align: center;
+}
+
+.mdst-platforms-lead {
+  margin: 0 auto 2.25rem;
+  max-width: 720px;
+  color: #5c6570;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.mdst-platforms-scroll {
+  overflow-x: auto;
+}
+
+.mdst-platforms-table {
+  width: 100%;
+  min-width: 860px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border: 1px solid #DCE3EB;
+}
+
+.mdst-platforms-table thead th {
+  background: #EDF4FF;
+  color: #363636;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  padding: 1rem 1.25rem;
+  border: 1px solid #DCE3EB;
+}
+
+.mdst-platforms-table thead th:last-child {
+  color: #337BFF;
+}
+
+.mdst-platforms-table td,
+.mdst-platforms-table tbody th {
+  padding: 1.35rem 1.25rem;
+  color: #1f2933;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.45;
+  vertical-align: middle;
+  text-align: left;
+  border: 1px solid #DCE3EB;
+  background: #fff;
+}
+
+.mdst-platforms-table tbody th.mdst-platforms-platform {
+  background: #fff !important;
+  background-color: #fff !important;
+}
+
+.mdst-platforms-table td.mdst-platforms-role {
+  background: #f3f6fb;
+}
+
+.mdst-platforms-name {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.mdst-platforms-name img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.mdst-platforms-name span {
+  max-width: 8.5rem;
+}

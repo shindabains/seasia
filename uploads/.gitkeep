@@ -1,0 +1,4 @@
+# Keep this directory for uploaded files
+# Files uploaded via contact form are stored here
+# This folder is outside /public for security reasons
+# Files are served via /api/uploads/[filename] route

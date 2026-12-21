@@ -1,0 +1,88 @@
+.usa-ecommerce-header {
+  background-color: #0b1c2d;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+a.usa-ecommerce-whatsapp-btn,
+.usa-ecommerce-whatsapp-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  border: 1.5px solid #25d366 !important;
+  background: transparent !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #25d366 !important;
+  text-decoration: none !important;
+}
+
+a.usa-ecommerce-whatsapp-btn:hover,
+.usa-ecommerce-whatsapp-btn:hover {
+  background: rgba(37, 211, 102, 0.08) !important;
+}
+
+.usa-ecommerce-header a.usa-ecommerce-cta-primary,
+.usa-ecommerce-header .usa-ecommerce-cta-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  background: #2563eb !important;
+  padding: 0.55rem 1.15rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+.usa-ecommerce-header a.usa-ecommerce-cta-primary:hover,
+.usa-ecommerce-header .usa-ecommerce-cta-primary:hover {
+  background: #1d4ed8 !important;
+}
+
+a.usa-ecommerce-header-phone,
+.usa-ecommerce-header-phone {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.45rem !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+  border: 1.5px solid #6e97f2 !important;
+  background: transparent !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  color: #6e97f2 !important;
+  text-decoration: none !important;
+}
+
+a.usa-ecommerce-header-phone:hover,
+.usa-ecommerce-header-phone:hover {
+  background: rgba(110, 151, 242, 0.12) !important;
+}
+
+@media (max-width: 639px) {
+  .usa-ecommerce-header-logo-icon {
+    display: block;
+    width: 26px;
+    height: 36px;
+  }
+
+  a.usa-ecommerce-header-phone,
+  .usa-ecommerce-header-phone {
+    padding: 0.45rem 0.7rem !important;
+    font-size: 0.8125rem !important;
+  }
+
+  a.usa-ecommerce-whatsapp-btn,
+  .usa-ecommerce-whatsapp-btn,
+  .usa-ecommerce-header a.usa-ecommerce-cta-primary,
+  .usa-ecommerce-header .usa-ecommerce-cta-primary {
+    display: none !important;
+  }
+}

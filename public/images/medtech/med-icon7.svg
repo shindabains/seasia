@@ -1,0 +1,9 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="64" height="64" rx="32" fill="white" fill-opacity="0.14"/>
+<path d="M22 20H26C27.1046 20 28 20.8954 28 22V26C28 27.1046 27.1046 28 26 28H22C20.8954 28 20 27.1046 20 26V22C20 20.8954 20.8954 20 22 20Z" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M38 20H42C43.1046 20 44 20.8954 44 22V26C44 27.1046 43.1046 28 42 28H38C36.8954 28 36 27.1046 36 26V22C36 20.8954 36.8954 20 38 20Z" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M30 36H34C35.1046 36 36 36.8954 36 38V42C36 43.1046 35.1046 44 34 44H30C28.8954 44 28 43.1046 28 42V38C28 36.8954 28.8954 36 30 36Z" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M28 24H36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M40 28V38C40 38.5304 39.7893 39.0391 39.4142 39.4142C39.0391 39.7893 38.5304 40 38 40H36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M24 28V38C24 38.5304 24.2107 39.0391 24.5858 39.4142C24.9609 39.7893 25.4696 40 26 40H28" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</svg>

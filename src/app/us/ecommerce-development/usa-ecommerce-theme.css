@@ -1,0 +1,51 @@
+/* US ecommerce landing — blue theme overrides */
+.usa-ecommerce-page a.usa-ecommerce-cta-primary,
+.usa-ecommerce-page .usa-ecommerce-cta-primary,
+.usa-ecommerce-page .usa-ecommerce-submit,
+.usa-ecommerce-page .usa-ecommerce-cta-submit,
+.usa-ecommerce-page .usa-ecommerce-build-badge {
+  background: #1d4ed8 !important;
+  color: #ffffff !important;
+  border-color: #2563eb !important;
+}
+
+.usa-ecommerce-page a.usa-ecommerce-cta-primary:hover,
+.usa-ecommerce-page .usa-ecommerce-cta-primary:hover,
+.usa-ecommerce-page .usa-ecommerce-submit:hover:not(:disabled),
+.usa-ecommerce-page .usa-ecommerce-cta-submit:hover {
+  background: #1d4ed8 !important;
+}
+
+.usa-ecommerce-page a.usa-ecommerce-cta-secondary,
+.usa-ecommerce-page .usa-ecommerce-cta-secondary {
+  background: transparent !important;
+  border-color: #6e97f2 !important;
+  color: #6e97f2 !important;
+}
+
+.usa-ecommerce-page .usa-ecommerce-accent,
+.usa-ecommerce-page .usa-ecommerce-badge,
+.usa-ecommerce-page .usa-ecommerce-stat-value,
+.usa-ecommerce-page .usa-ecommerce-challenge-badge,
+.usa-ecommerce-page .usa-ecommerce-ai-badge,
+.usa-ecommerce-page .usa-ecommerce-cta-badge {
+  color: #6e97f2 !important;
+  border-color: #6e97f2 !important;
+}
+
+.usa-ecommerce-page .usa-ecommerce-ai-dot {
+  background: #6e97f2 !important;
+}
+
+.usa-ecommerce-page .usa-ecommerce-cta-checkbox-box {
+  border-color: #6e97f2 !important;
+}
+
+.usa-ecommerce-page .usa-ecommerce-cta-checkbox-box.is-checked {
+  background: #2563eb !important;
+  border-color: #2563eb !important;
+}
+
+.usa-ecommerce-page .usa-ecommerce-footer-link:hover {
+  color: #6e97f2 !important;
+}

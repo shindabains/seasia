@@ -1,0 +1,54 @@
+.usa-healthcare-outcomes-card {
+  background: #052c27 !important;
+  box-shadow: none !important;
+}
+
+.usa-healthcare-outcomes-card img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  transform: scale(1.16) !important;
+  transform-origin: center center !important;
+}
+
+.usa-healthcare-outcomes-card img.usa-healthcare-outcomes-photo-inset {
+  transform: scale(1.4) !important;
+  transform-origin: center 46% !important;
+}
+
+.usa-healthcare-outcomes-card:hover,
+.usa-healthcare-outcomes-card:hover img {
+  filter: none !important;
+  box-shadow: none !important;
+}
+
+.usa-healthcare-outcomes-card:hover {
+  transform: none !important;
+}
+
+.usa-healthcare-outcomes-card:hover img {
+  transform: scale(1.16) !important;
+}
+
+.usa-healthcare-outcomes-card:hover img.usa-healthcare-outcomes-photo-inset {
+  transform: scale(1.4) !important;
+}
+
+.usa-healthcare-outcomes-shade {
+  display: none !important;
+}
+
+.usa-healthcare-outcomes-body {
+  color: #fff !important;
+}
+
+.usa-healthcare-outcomes-copy,
+.usa-healthcare-outcomes-card-title,
+.usa-healthcare-outcomes-category,
+.usa-healthcare-outcomes-body {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}

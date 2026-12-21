@@ -1,0 +1,88 @@
+.ae-healthcare-testimonials {
+  background: #eef3fb;
+  padding: 4.5rem 1.25rem 4.75rem;
+}
+
+.ae-healthcare-testimonials-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.ae-healthcare-testimonials-title {
+  margin: 0 0 1.75rem !important;
+  color: #0b1224 !important;
+  font-size: clamp(32px, 3.2vw, 44px) !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+
+.ae-healthcare-testimonials-track {
+  overflow: hidden;
+}
+
+.ae-healthcare-testimonials-swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+.ae-healthcare-testimonials-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  min-height: 300px;
+  border-radius: 1.05rem;
+  background: #fff;
+  padding: 1.35rem 1.2rem 1.15rem;
+  box-shadow: 0 8px 24px rgba(16, 40, 72, 0.05);
+}
+
+.ae-healthcare-testimonials-mark {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.ae-healthcare-testimonials-quote {
+  margin: 0 !important;
+  flex: 1;
+  color: #5b6573 !important;
+  font-size: 18px !important;
+  line-height: 1.55 !important;
+}
+
+.ae-healthcare-testimonials-byline {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1.15rem;
+  color: #0b1224;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.ae-healthcare-testimonials-avatar {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  .ae-healthcare-testimonials-quote {
+    font-size: 16px !important;
+  }
+}
+
+@media (min-width: 640px) {
+  .ae-healthcare-testimonials {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ae-healthcare-testimonials {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}

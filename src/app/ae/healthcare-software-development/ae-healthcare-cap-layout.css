@@ -1,0 +1,9 @@
+.ae-healthcare-cap-title,
+.ae-healthcare-cap-lead {
+  max-width: none !important;
+}
+
+.ae-healthcare-cap-tab.is-active,
+.ae-healthcare-cap-item.is-open .ae-healthcare-cap-trigger {
+  background: rgba(23, 105, 210, 0.08) !important;
+}
